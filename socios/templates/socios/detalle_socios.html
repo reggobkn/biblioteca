@@ -1,0 +1,13 @@
+{% extends 'socios/base_socios.html' %}
+
+{% block contenido %}
+<h2>{{ organizacion.nombre }}</h2>
+
+<p><strong>Tipo:</strong> {{ organizacion.tipo }}</p>
+<p><strong>Dirección:</strong> {{ organizacion.direccion }}</p>
+<p><strong>Contacto:</strong> {{ organizacion.contacto }}</p>
+<p><strong>Descripción:</strong> {{ organizacion.descripcion }}</p>
+
+<a href="{% url 'lista_organizaciones' %}">Volver a la lista de organizaciones</a>
+
+{% endblock %} 
